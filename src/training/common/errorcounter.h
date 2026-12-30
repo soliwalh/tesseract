@@ -110,7 +110,7 @@ public:
   // * The page_images vector may contain a Pix* (which may be nullptr) for each
   //   page index assigned to the samples.
   // * The it provides encapsulated iteration over some sample set.
-  // * The outputs unichar_error, scaled_error and totals_report are all
+  // * The outputs unichar_error, scaled_error and fonts_report are all
   //   optional.
   // * If not nullptr, unichar error gets the top1 unichar error rate.
   // * Scaled_error gets the error chosen by boosting_mode weighted by the
