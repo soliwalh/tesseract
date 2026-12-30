@@ -1,4 +1,3 @@
-<!-- BEGIN SYNEXIA-LDD-INVARIANT-1 -->
 # Start here: M3 and MOP in one page (owner, 2026-12-20)
 <!-- MOP-SIMPLE-CORE-PREAMBLE-2026-12-20-1 -->
 <!-- MOP-ONE-SCOPE-PER-LLM-PASS-2026-12-20-1 -->
@@ -63,6 +62,7 @@ all implementations and callers on drill-up. Preserve contracts and existing hie
 explicit reason when an abstract base or new interface is unnecessary, illegal or unsafe. Never
 force empty inheritance layers, marker interfaces, or extra dispatch on measured hot paths.
 Full rule: SYNEXIA-UNIVERSAL-API-ATOM-PATTERN-EVOLUTION-1, contract/abstract/concrete role section.
+<!-- BEGIN SYNEXIA-LDD-INVARIANT-1 -->
 ## Log-Driven Scaffolding Development (LDD)
 
 Use LDD for code, tests and documentation in every project. Respect stricter local contracts, privacy, licensing and release rules.
