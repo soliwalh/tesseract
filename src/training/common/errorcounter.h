@@ -110,7 +110,7 @@ public:
   // * The page_images vector may contain a Pix* (which may be nullptr) for each
   //   page index assigned to the samples.
   // * The it provides encapsulated iteration over some sample set.
-  // * The outputs unichar_error, scaled_error and totals_report are all
+  // * The outputs unichar_error, scaled_error and fonts_report are all
   //   optional.
   // * If not nullptr, unichar error gets the top1 unichar error rate.
   // * Scaled_error gets the error chosen by boosting_mode weighted by the
@@ -186,7 +186,7 @@ private:
   static bool ReportString(bool even_if_empty, const Counts &counts, std::string &report);
 
   // Computes the error rates and returns in rates which is an array of size
-  // CT_SIZE. Returns false if there is no data, leaving rates unchanged.
+  // CT_SIZE. The rates are always set. Returns false if there is no data.
   static bool ComputeRates(const Counts &counts, double rates[CT_SIZE]);
 
   // Total scaled error used by boosting algorithms.
